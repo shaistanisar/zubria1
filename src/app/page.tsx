@@ -7,7 +7,7 @@ const page = () => {
   <div className="pt-6 md:p-8 text-center md:text-left space-y-4">
     <blockquote>
       <p className="text-lg font-medium">
-        “my name is shaista nisar iam  developer in A.i..now iam creat a project acording to "sir asif langhra" .”
+        “my name is shaista nisar iam  developer in A.i..now iam creat a project acording to "sir asif langhra"he is a great leader ,advisor .”
       </p>
     </blockquote>
     <figcaption className="font-medium">
